@@ -98,20 +98,6 @@
     "createdAt": 1792869952000
   },
   {
-    "id": "1136866752",
-    "href": "https://www.trendyol.com/my-arja-jeans/yu-ksek-likrali-wide-leg-palazzo-kadin-plazzo-kot-pantolon-p-1136866752?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Likralı Wide Leg Palazzo Kadın Plazzo Kot Pantolon",
-    "brand": "MY ARJA JEANS",
-    "price": "1.460,00 TL",
-    "salePrice": 1460,
-    "listPrice": 1460,
-    "stock": 20000,
-    "image": "https://cdn.dsmcdn.com/ty2016/prod/QC_ENRICHMENT/20261111/00/a374fd28-a063-38f6-b6fa-97b79a4c8ac7/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1136866752.jpg",
-    "isNew": false,
-    "createdAt": 1790359777000
-  },
-  {
     "id": "1143062869",
     "href": "https://www.trendyol.com/my-arja-jeans/yu-ksek-likrali-genis-pac-a-palazzo-kadin-kot-pantolon-wide-lige-jean-p-1143062869?merchantId=1199692&filterOverPriceListings=false",
     "name": "Yüksek Likralı Geniş Paça Palazzo Kadın Kot Pantolon Wide Lige Jean",
@@ -180,6 +166,20 @@
     "localImage": "brand_assets/products/1137384596.jpg",
     "isNew": false,
     "createdAt": 1776955113000
+  },
+  {
+    "id": "1135677255",
+    "href": "https://www.trendyol.com/my-arja-jeans/yu-ksek-likrali-genis-pac-a-palazzo-kadin-kot-pantolon-wide-lige-jean-p-1135677255?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Likralı Geniş Paça Palazzo Kadın Kot Pantolon Wide Lige Jean",
+    "brand": "MY ARJA JEANS",
+    "price": "1.460,00 TL",
+    "salePrice": 1460,
+    "listPrice": 1460,
+    "stock": 20000,
+    "image": "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260928/13/2e604217-8e85-302d-801b-d32951f9953a/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1135677255.jpg",
+    "isNew": true,
+    "createdAt": 1776874879000
   },
   {
     "id": "1136283712",
@@ -315,7 +315,7 @@
     "price": "1.450,00 TL",
     "salePrice": 1450,
     "listPrice": 1450,
-    "stock": 19996,
+    "stock": 19994,
     "image": "https://cdn.dsmcdn.com/ty2036/prod/QC_ENRICHMENT/20261127/04/d70fde0a-de81-3bf0-8b2a-445f1791cf99/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1133087286.jpg",
     "isNew": false,
@@ -385,7 +385,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19841,
+    "stock": 19839,
     "image": "https://cdn.dsmcdn.com/ty1993/prod/QC_ENRICHMENT/20261027/14/33e103bd-3bd8-344e-83e7-fa7236ce9ac7/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139613734.jpg",
     "isNew": false,
@@ -455,7 +455,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 4874,
+    "stock": 4873,
     "image": "https://cdn.dsmcdn.com/ty1994/prod/QC_ENRICHMENT/20261027/14/fb13d8e6-4b54-3e4d-9e99-c62a7f2b9ba5/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139601947.jpg",
     "isNew": false,
@@ -700,20 +700,6 @@
     "createdAt": 1791383082000
   },
   {
-    "id": "1167913092",
-    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
-    "brand": "Trendrift Store",
-    "price": "1.599,00 TL",
-    "salePrice": 1599,
-    "listPrice": 1599,
-    "stock": 20,
-    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1167913092.jpg",
-    "isNew": true,
-    "createdAt": 1793976891000
-  },
-  {
     "id": "1139341140",
     "href": "https://www.trendyol.com/my-arja-jeans/denim-kadin-arkadan-yirtmac-li-yu-ksek-bel-kot-etek-p-1139341140?merchantId=1199692&filterOverPriceListings=false",
     "name": "denim kadın arkadan yırtmaçlı Yüksek Bel Kot Etek",
@@ -740,6 +726,20 @@
     "localImage": "brand_assets/products/1130183699.jpg",
     "isNew": false,
     "createdAt": 1775633136000
+  },
+  {
+    "id": "1167913092",
+    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
+    "brand": "Trendrift Store",
+    "price": "1.599,00 TL",
+    "salePrice": 1599,
+    "listPrice": 1599,
+    "stock": 16,
+    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1167913092.jpg",
+    "isNew": true,
+    "createdAt": 1793976891000
   },
   {
     "id": "1132022869",
