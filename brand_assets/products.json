@@ -56,20 +56,6 @@
     "createdAt": 1792869953000
   },
   {
-    "id": "1113381907",
-    "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-kot-etek-kadin-arkadan-yirtmac-li-midi-boy-denim-etek-gu-nlu-k-ofis-s-ik-p-1113381907?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Kot Etek Kadın – Arkadan Yırtmaçlı Midi Boy Denim Etek Günlük & Ofis Şık",
-    "brand": "FlexiFit",
-    "price": "1.599,00 TL",
-    "salePrice": 1599,
-    "listPrice": 1599,
-    "stock": 20000,
-    "image": "https://cdn.dsmcdn.com/ty1912/prod/QC_ENRICHMENT/20260623/03/e32b8de0-9343-375b-b1be-6cc0b9ce7385/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1113381907.jpg",
-    "isNew": false,
-    "createdAt": 1792869953000
-  },
-  {
     "id": "1075045871",
     "href": "https://www.trendyol.com/flexifit/slim-havuc-pac-a-kemerli-kadin-pantolon-zamansiz-s-iklik-maksimum-konfor-modern-siluet-p-1075045871?merchantId=1199692&filterOverPriceListings=false",
     "name": "Slim Havuç Paça Kemerli Kadın Pantolon – Zamansız Şıklık, Maksimum Konfor, Modern Siluet",
@@ -238,6 +224,20 @@
     "createdAt": 1765517394000
   },
   {
+    "id": "1113381907",
+    "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-kot-etek-kadin-arkadan-yirtmac-li-midi-boy-denim-etek-gu-nlu-k-ofis-s-ik-p-1113381907?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Kot Etek Kadın – Arkadan Yırtmaçlı Midi Boy Denim Etek Günlük & Ofis Şık",
+    "brand": "FlexiFit",
+    "price": "1.599,00 TL",
+    "salePrice": 1599,
+    "listPrice": 1599,
+    "stock": 19999,
+    "image": "https://cdn.dsmcdn.com/ty1912/prod/QC_ENRICHMENT/20260623/03/e32b8de0-9343-375b-b1be-6cc0b9ce7385/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1113381907.jpg",
+    "isNew": false,
+    "createdAt": 1792869953000
+  },
+  {
     "id": "1075045876",
     "href": "https://www.trendyol.com/flexifit/slim-havuc-pac-a-kemerli-kadin-pantolon-zamansiz-s-iklik-maksimum-konfor-modern-siluet-p-1075045876?merchantId=1199692&filterOverPriceListings=false",
     "name": "Slim Havuç Paça Kemerli Kadın Pantolon – Zamansız Şıklık, Maksimum Konfor, Modern Siluet",
@@ -266,20 +266,6 @@
     "createdAt": 1764860444000
   },
   {
-    "id": "1093858931",
-    "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-mom-boyfriend-kadin-jean-pantolon-rahat-kalip-denim-bej-p-1093858931?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Mom Boyfriend Kadın Jean Pantolon | Rahat Kalıp | Denim | BEJ",
-    "brand": "FlexiFit",
-    "price": "1.499,00 TL",
-    "salePrice": 1499,
-    "listPrice": 1499,
-    "stock": 19998,
-    "image": "https://cdn.dsmcdn.com/ty1991/prod/QC_ENRICHMENT/20261024/22/952e38b1-9bf6-308a-9dee-e8aceb4fc0e4/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1093858931.jpg",
-    "isNew": false,
-    "createdAt": 1792756991000
-  },
-  {
     "id": "1133002848",
     "href": "https://www.trendyol.com/my-arja-jeans/boyfriend-yu-ksek-kadin-kot-pantolon-rahat-kalip-mom-fit-jean-pantolon-denim-kumas-p-1133002848?merchantId=1199692&filterOverPriceListings=false",
     "name": "Boyfriend Yüksek Kadın Kot Pantolon - Rahat Kalıp Mom Fit jean Pantolon - Denim Kumaş",
@@ -294,18 +280,18 @@
     "createdAt": 1776152719000
   },
   {
-    "id": "1142973745",
-    "href": "https://www.trendyol.com/my-arja-jeans/yu-ksekbel-dar-pac-a-kadin-kot-pantolon-ski-nny-kalip-p-1142973745?merchantId=1199692&filterOverPriceListings=false",
-    "name": "YÜKSEKBEL DAR PAÇA KADIN KOT PANTOLON -SKİNNY KALIP-",
-    "brand": "MY ARJA JEANS",
-    "price": "1.430,00 TL",
-    "salePrice": 1430,
-    "listPrice": 1430,
-    "stock": 19996,
-    "image": "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260928/17/af0878ee-047d-3856-8ce0-29c67935c008/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1142973745.jpg",
+    "id": "1093858931",
+    "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-mom-boyfriend-kadin-jean-pantolon-rahat-kalip-denim-bej-p-1093858931?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Mom Boyfriend Kadın Jean Pantolon | Rahat Kalıp | Denim | BEJ",
+    "brand": "FlexiFit",
+    "price": "1.499,00 TL",
+    "salePrice": 1499,
+    "listPrice": 1499,
+    "stock": 19997,
+    "image": "https://cdn.dsmcdn.com/ty1991/prod/QC_ENRICHMENT/20261024/22/952e38b1-9bf6-308a-9dee-e8aceb4fc0e4/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1093858931.jpg",
     "isNew": false,
-    "createdAt": 1778157832000
+    "createdAt": 1792756991000
   },
   {
     "id": "1133087286",
@@ -315,7 +301,7 @@
     "price": "1.450,00 TL",
     "salePrice": 1450,
     "listPrice": 1450,
-    "stock": 19991,
+    "stock": 19990,
     "image": "https://cdn.dsmcdn.com/ty2036/prod/QC_ENRICHMENT/20261127/04/d70fde0a-de81-3bf0-8b2a-445f1791cf99/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1133087286.jpg",
     "isNew": false,
@@ -371,7 +357,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19952,
+    "stock": 19951,
     "image": "https://cdn.dsmcdn.com/ty1994/prod/QC_ENRICHMENT/20261027/14/5b6a051e-6120-3426-9a7c-179e83b80990/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139600395.jpg",
     "isNew": false,
@@ -686,20 +672,6 @@
     "createdAt": 1776335346000
   },
   {
-    "id": "1074645990",
-    "href": "https://www.trendyol.com/flexifit/kadin-yu-ksek-bel-pensli-zra-pantolon-business-ofis-kombin-p-1074645990?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Kadın Yüksek Bel Pensli Zra Pantolon – Business & Ofis Kombin",
-    "brand": "FlexiFit",
-    "price": "1.499,00 TL",
-    "salePrice": 1499,
-    "listPrice": 1499,
-    "stock": 23,
-    "image": "https://cdn.dsmcdn.com/ty1919/prod/QC_ENRICHMENT/20260710/12/06ec7b0a-4438-3c9b-8255-243ab3d2fe6a/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1074645990.jpg",
-    "isNew": false,
-    "createdAt": 1791383082000
-  },
-  {
     "id": "1130183699",
     "href": "https://www.trendyol.com/my-arja-jeans/arkadan-yirtmac-li-midi-boy-yu-ksek-bel-kot-etek-p-1130183699?merchantId=1199692&filterOverPriceListings=false",
     "name": "Arkadan Yırtmaçlı Midi Boy Yüksek Bel Kot Etek",
@@ -742,20 +714,6 @@
     "createdAt": 1775975088000
   },
   {
-    "id": "1167913092",
-    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
-    "brand": "Trendrift Store",
-    "price": "1.599,00 TL",
-    "salePrice": 1599,
-    "listPrice": 1599,
-    "stock": 15,
-    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1167913092.jpg",
-    "isNew": false,
-    "createdAt": 1793976891000
-  },
-  {
     "id": "1130731114",
     "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-kot-etek-kadin-arkadan-yirtmac-li-midi-boy-denim-etek-gu-nlu-k-ofis-s-ik-p-1130731114?merchantId=1199692&filterOverPriceListings=false",
     "name": "Yüksek Bel Kot Etek Kadın – Arkadan Yırtmaçlı Midi Boy Denim Etek Günlük & Ofis Şık",
@@ -770,18 +728,18 @@
     "createdAt": 1792869953000
   },
   {
-    "id": "1158092733",
-    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-kahve-tint-rahat-kesim-deri-kemer-hediyeli-p-1158092733?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Baggy Jean Kot Pantolon Kahve Tint- Rahat Kesim Deri Kemer Hediyeli",
+    "id": "1167913092",
+    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
     "brand": "Trendrift Store",
     "price": "1.599,00 TL",
     "salePrice": 1599,
     "listPrice": 1599,
-    "stock": 12,
-    "image": "https://cdn.dsmcdn.com/ty1914/prod/QC_ENRICHMENT/20260712/04/0478a9c4-4239-3f88-b745-358f1359bf87/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1158092733.jpg",
-    "isNew": true,
-    "createdAt": 1794336272000
+    "stock": 14,
+    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1167913092.jpg",
+    "isNew": false,
+    "createdAt": 1793976891000
   },
   {
     "id": "1139637862",
@@ -796,6 +754,20 @@
     "localImage": "brand_assets/products/1139637862.jpg",
     "isNew": false,
     "createdAt": 1777392686000
+  },
+  {
+    "id": "1158092733",
+    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-kahve-tint-rahat-kesim-deri-kemer-hediyeli-p-1158092733?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Baggy Jean Kot Pantolon Kahve Tint- Rahat Kesim Deri Kemer Hediyeli",
+    "brand": "Trendrift Store",
+    "price": "1.599,00 TL",
+    "salePrice": 1599,
+    "listPrice": 1599,
+    "stock": 11,
+    "image": "https://cdn.dsmcdn.com/ty1914/prod/QC_ENRICHMENT/20260712/04/0478a9c4-4239-3f88-b745-358f1359bf87/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1158092733.jpg",
+    "isNew": true,
+    "createdAt": 1794336272000
   },
   {
     "id": "1113381932",
@@ -938,20 +910,6 @@
     "createdAt": 1791383082000
   },
   {
-    "id": "1140843766",
-    "href": "https://www.trendyol.com/my-arja-jeans/kadin-yu-ksekbel-kemerli-o-nu-c-imali-mevsi-mli-k-geni-s-pac-ali-kumas-pantolon-p-1140843766?merchantId=1199692&filterOverPriceListings=false",
-    "name": "KADIN YÜKSEKBEL KEMERLİ ÖNÜ ÇIMALI MEVSİMLİK GENİŞ PAÇALI KUMAŞ PANTOLON",
-    "brand": "MY ARJA JEANS",
-    "price": "1.450,00 TL",
-    "salePrice": 1450,
-    "listPrice": 1450,
-    "stock": 8,
-    "image": "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260928/20/6e55e7b3-4549-3ec5-8901-34aa3323e9dc/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1140843766.jpg",
-    "isNew": false,
-    "createdAt": 1777632608000
-  },
-  {
     "id": "1066241233",
     "href": "https://www.trendyol.com/my-arja-jeans/kadin-yu-ksek-bel-tam-kalip-lazer-kesim-gri-kar-palazzo-pantolon-p-1066241233?merchantId=1199692&filterOverPriceListings=false",
     "name": "Kadın Yüksek Bel Tam Kalıp Lazer Kesim GRİKAR Palazzo Pantolon",
@@ -964,20 +922,6 @@
     "localImage": "brand_assets/products/1066241233.jpg",
     "isNew": false,
     "createdAt": 1765620519000
-  },
-  {
-    "id": "1074118706",
-    "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-mom-boyfriend-kadin-jean-pantolon-rahat-kalip-denim-ac-ik-gri-p-1074118706?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Mom Boyfriend Kadın Jean Pantolon | Rahat Kalıp | Denim | AÇIK GRİ",
-    "brand": "FlexiFit",
-    "price": "1.599,00 TL",
-    "salePrice": 1599,
-    "listPrice": 1599,
-    "stock": 5,
-    "image": "https://cdn.dsmcdn.com/ty1911/prod/QC_ENRICHMENT/20260712/08/a6798b85-7769-37b5-9e72-88dfbf7f761b/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1074118706.jpg",
-    "isNew": false,
-    "createdAt": 1792756991000
   },
   {
     "id": "1136119521",
@@ -1020,20 +964,6 @@
     "localImage": "brand_assets/products/1133002797.jpg",
     "isNew": false,
     "createdAt": 1776152581000
-  },
-  {
-    "id": "1140843765",
-    "href": "https://www.trendyol.com/my-arja-jeans/kadin-yu-ksekbel-kemerli-o-nu-c-imali-mevsi-mli-k-geni-s-pac-ali-kumas-pantolon-p-1140843765?merchantId=1199692&filterOverPriceListings=false",
-    "name": "KADIN YÜKSEKBEL KEMERLİ ÖNÜ ÇIMALI MEVSİMLİK GENİŞ PAÇALI KUMAŞ PANTOLON",
-    "brand": "MY ARJA JEANS",
-    "price": "1.450,00 TL",
-    "salePrice": 1450,
-    "listPrice": 1450,
-    "stock": 4,
-    "image": "https://cdn.dsmcdn.com/ty1970/prod/QC_ENRICHMENT/20261001/13/1865412f-92a4-3868-9048-b6eed0514022/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1140843765.jpg",
-    "isNew": false,
-    "createdAt": 1777632668000
   },
   {
     "id": "1136283709",
