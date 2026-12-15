@@ -371,7 +371,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19829,
+    "stock": 19826,
     "image": "https://cdn.dsmcdn.com/ty1993/prod/QC_ENRICHMENT/20261027/14/33e103bd-3bd8-344e-83e7-fa7236ce9ac7/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139613734.jpg",
     "isNew": false,
@@ -604,7 +604,7 @@
   {
     "id": "1130220813",
     "href": "https://www.trendyol.com/my-arja-jeans/kadin-havuc-pac-a-pileli-kemerli-mevsimlik-kumas-pantolon-p-1130220813?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Kadın HAVUÇ Paça Pileli Kemerli Mevsimlik Kumaş Pantolon",
+    "name": "Kadın HAVUÇ Paça Pileli Kemerli Mevsimlik Kuma�� Pantolon",
     "brand": "MY ARJA JEANS",
     "price": "1.369,99 TL",
     "salePrice": 1369.99,
@@ -665,25 +665,11 @@
     "price": "1.599,00 TL",
     "salePrice": 1599,
     "listPrice": 1599,
-    "stock": 100,
+    "stock": 99,
     "image": "https://cdn.dsmcdn.com/ty1995/prod/QC_ENRICHMENT/20261028/23/763e2a59-5467-3160-9175-17472f2ce333/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1134106166.jpg",
     "isNew": false,
     "createdAt": 1776335346000
-  },
-  {
-    "id": "1130183699",
-    "href": "https://www.trendyol.com/my-arja-jeans/arkadan-yirtmac-li-midi-boy-yu-ksek-bel-kot-etek-p-1130183699?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Arkadan Yırtmaçlı Midi Boy Yüksek Bel Kot Etek",
-    "brand": "MY ARJA JEANS",
-    "price": "1.400,00 TL",
-    "salePrice": 1400,
-    "listPrice": 1400,
-    "stock": 18,
-    "image": "https://cdn.dsmcdn.com/ty1973/prod/QC_ENRICHMENT/20261007/07/19061cd0-32e3-3053-ac0b-5a99f6388aae/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1130183699.jpg",
-    "isNew": false,
-    "createdAt": 1775633136000
   },
   {
     "id": "1139341140",
@@ -698,6 +684,20 @@
     "localImage": "brand_assets/products/1139341140.jpg",
     "isNew": false,
     "createdAt": 1777366455000
+  },
+  {
+    "id": "1130183699",
+    "href": "https://www.trendyol.com/my-arja-jeans/arkadan-yirtmac-li-midi-boy-yu-ksek-bel-kot-etek-p-1130183699?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Arkadan Yırtmaçlı Midi Boy Yüksek Bel Kot Etek",
+    "brand": "MY ARJA JEANS",
+    "price": "1.400,00 TL",
+    "salePrice": 1400,
+    "listPrice": 1400,
+    "stock": 17,
+    "image": "https://cdn.dsmcdn.com/ty1973/prod/QC_ENRICHMENT/20261007/07/19061cd0-32e3-3053-ac0b-5a99f6388aae/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1130183699.jpg",
+    "isNew": false,
+    "createdAt": 1775633136000
   },
   {
     "id": "1132022869",
@@ -1036,6 +1036,34 @@
     "createdAt": 1765827146000
   },
   {
+    "id": "1074645990",
+    "href": "https://www.trendyol.com/flexifit/kadin-yu-ksek-bel-pensli-zra-pantolon-business-ofis-kombin-p-1074645990?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Kadın Yüksek Bel Pensli Zra Pantolon – Business & Ofis Kombin",
+    "brand": "FlexiFit",
+    "price": "1.499,00 TL",
+    "salePrice": 1499,
+    "listPrice": 1499,
+    "stock": 2,
+    "image": "https://cdn.dsmcdn.com/ty1919/prod/QC_ENRICHMENT/20260710/12/06ec7b0a-4438-3c9b-8255-243ab3d2fe6a/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1074645990.jpg",
+    "isNew": true,
+    "createdAt": 1791383084000
+  },
+  {
+    "id": "1142973745",
+    "href": "https://www.trendyol.com/my-arja-jeans/yu-ksekbel-dar-pac-a-kadin-kot-pantolon-ski-nny-kalip-p-1142973745?merchantId=1199692&filterOverPriceListings=false",
+    "name": "YÜKSEKBEL DAR PAÇA KADIN KOT PANTOLON -SKİNNY KALIP-",
+    "brand": "MY ARJA JEANS",
+    "price": "1.430,00 TL",
+    "salePrice": 1430,
+    "listPrice": 1430,
+    "stock": 2,
+    "image": "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260928/17/af0878ee-047d-3856-8ce0-29c67935c008/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1142973745.jpg",
+    "isNew": true,
+    "createdAt": 1778158314000
+  },
+  {
     "id": "1067937771",
     "href": "https://www.trendyol.com/my-arja-jeans/boru-pac-a-yu-ksek-bel-regular-fit-likrali-kadin-kot-pantolon-p-1067937771?merchantId=1199692&filterOverPriceListings=false",
     "name": "Boru Paça Yüksek Bel Regular Fit Likralı Kadın Kot Pantolon",
@@ -1062,5 +1090,33 @@
     "localImage": "brand_assets/products/1066171806.jpg",
     "isNew": false,
     "createdAt": 1765607107000
+  },
+  {
+    "id": "1140843765",
+    "href": "https://www.trendyol.com/my-arja-jeans/kadin-yu-ksekbel-kemerli-o-nu-c-imali-mevsi-mli-k-geni-s-pac-ali-kumas-pantolon-p-1140843765?merchantId=1199692&filterOverPriceListings=false",
+    "name": "KADIN YÜKSEKBEL KEMERLİ ÖNÜ ÇIMALI MEVSİMLİK GENİŞ PAÇALI KUMAŞ PANTOLON",
+    "brand": "MY ARJA JEANS",
+    "price": "1.450,00 TL",
+    "salePrice": 1450,
+    "listPrice": 1450,
+    "stock": 1,
+    "image": "https://cdn.dsmcdn.com/ty1970/prod/QC_ENRICHMENT/20261001/13/1865412f-92a4-3868-9048-b6eed0514022/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1140843765.jpg",
+    "isNew": true,
+    "createdAt": 1777632668000
+  },
+  {
+    "id": "1140843766",
+    "href": "https://www.trendyol.com/my-arja-jeans/kadin-yu-ksekbel-kemerli-o-nu-c-imali-mevsi-mli-k-geni-s-pac-ali-kumas-pantolon-p-1140843766?merchantId=1199692&filterOverPriceListings=false",
+    "name": "KADIN YÜKSEKBEL KEMERLİ ÖNÜ ÇIMALI MEVSİMLİK GENİŞ PAÇALI KUMAŞ PANTOLON",
+    "brand": "MY ARJA JEANS",
+    "price": "1.450,00 TL",
+    "salePrice": 1450,
+    "listPrice": 1450,
+    "stock": 1,
+    "image": "https://cdn.dsmcdn.com/ty1966/prod/QC_ENRICHMENT/20260928/20/6e55e7b3-4549-3ec5-8901-34aa3323e9dc/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1140843766.jpg",
+    "isNew": true,
+    "createdAt": 1777632608000
   }
 ]
