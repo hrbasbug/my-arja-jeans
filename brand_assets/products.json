@@ -315,7 +315,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19986,
+    "stock": 19985,
     "image": "https://cdn.dsmcdn.com/ty1994/prod/QC_ENRICHMENT/20261027/14/d8a5e65a-0037-33f2-8490-743bac5531b9/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139601707.jpg",
     "isNew": false,
@@ -329,7 +329,7 @@
     "price": "1.430,00 TL",
     "salePrice": 1430,
     "listPrice": 1430,
-    "stock": 19978,
+    "stock": 19977,
     "image": "https://cdn.dsmcdn.com/ty2056/prod/QC_ENRICHMENT/20261210/10/2f400eeb-9402-3e70-9280-04ea2b3d40bc/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1135527359.jpg",
     "isNew": false,
@@ -651,7 +651,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 52,
+    "stock": 50,
     "image": "https://cdn.dsmcdn.com/ty2069/prod/QC_ENRICHMENT/20261219/22/24ff63e8-d19a-38d3-ba5c-701cedc2f774/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139600395.jpg",
     "isNew": false,
@@ -756,9 +756,23 @@
     "createdAt": 1794336272000
   },
   {
+    "id": "1167913092",
+    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
+    "brand": "Trendrift Store",
+    "price": "1.599,00 TL",
+    "salePrice": 1599,
+    "listPrice": 1599,
+    "stock": 11,
+    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1167913092.jpg",
+    "isNew": false,
+    "createdAt": 1793976891000
+  },
+  {
     "id": "1113381932",
     "href": "https://www.trendyol.com/flexifit/yu-ksek-bel-beyaz-kot-etek-kadin-arkadan-yirtmac-li-midi-boy-denim-etek-gu-nlu-k-ofis-s-ik-p-1113381932?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Beyaz Kot Etek Kadın – Arkadan Yırtma��lı Midi Boy Denim Etek Günlük & Ofis Şık",
+    "name": "Yüksek Bel Beyaz Kot Etek Kadın – Arkadan Yırtmaçlı Midi Boy Denim Etek Günlük & Ofis Şık",
     "brand": "FlexiFit",
     "price": "1.599,00 TL",
     "salePrice": 1599,
@@ -796,20 +810,6 @@
     "localImage": "brand_assets/products/1130183741.jpg",
     "isNew": false,
     "createdAt": 1775633314000
-  },
-  {
-    "id": "1167913092",
-    "href": "https://www.trendyol.com/trendrift-store/yu-ksek-bel-baggy-jean-kot-pantolon-yes-il-tint-rahat-kesim-deri-kemer-hediyeli-p-1167913092?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Baggy Jean Kot Pantolon Yeşil Tint - Rahat Kesim Deri Kemer Hediyeli",
-    "brand": "Trendrift Store",
-    "price": "1.599,00 TL",
-    "salePrice": 1599,
-    "listPrice": 1599,
-    "stock": 10,
-    "image": "https://cdn.dsmcdn.com/ty2015/prod/QC_ENRICHMENT/20261110/21/1336c49e-4a32-375f-a219-b6eee872e78b/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1167913092.jpg",
-    "isNew": false,
-    "createdAt": 1793976891000
   },
   {
     "id": "1075045869",
@@ -1047,7 +1047,7 @@
     "image": "https://cdn.dsmcdn.com/ty1919/prod/QC_ENRICHMENT/20260710/12/06ec7b0a-4438-3c9b-8255-243ab3d2fe6a/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1074645990.jpg",
     "isNew": false,
-    "createdAt": 1791383084000
+    "createdAt": 1791383083000
   },
   {
     "id": "1142973745",
