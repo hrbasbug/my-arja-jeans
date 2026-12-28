@@ -273,7 +273,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19984,
+    "stock": 19983,
     "image": "https://cdn.dsmcdn.com/ty2102/prod/QC_ENRICHMENT/20261224/21/39ac357c-0495-32da-8aeb-e1f0e8693814/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139601707.jpg",
     "isNew": false,
@@ -315,7 +315,7 @@
     "price": "1.600,00 TL",
     "salePrice": 1600,
     "listPrice": 1600,
-    "stock": 19817,
+    "stock": 19816,
     "image": "https://cdn.dsmcdn.com/ty2101/prod/QC_ENRICHMENT/20261224/21/231de408-8ed9-3292-b690-8d17572a1481/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139613734.jpg",
     "isNew": false,
@@ -483,7 +483,7 @@
     "price": "1.700,00 TL",
     "salePrice": 1700,
     "listPrice": 1700,
-    "stock": 17,
+    "stock": 32,
     "image": "https://cdn.dsmcdn.com/ty2103/prod/QC_ENRICHMENT/20261224/22/0478a9c4-4239-3f88-b745-358f1359bf87/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1158092733.jpg",
     "isNew": false,
@@ -502,6 +502,20 @@
     "localImage": "brand_assets/products/1139341140.jpg",
     "isNew": false,
     "createdAt": 1777366455000
+  },
+  {
+    "id": "1134106166",
+    "href": "https://www.trendyol.com/hepli-na/yu-ksek-bel-siyah-baggy-jean-kot-pantolon-deri-kemer-hediyeli-p-1134106166?merchantId=1199692&filterOverPriceListings=false",
+    "name": "Yüksek Bel Siyah Baggy Jean Kot Pantolon - Deri Kemer Hediyeli",
+    "brand": "HEPLİNA",
+    "price": "1.700,00 TL",
+    "salePrice": 1700,
+    "listPrice": 1700,
+    "stock": 17,
+    "image": "https://cdn.dsmcdn.com/ty2102/prod/QC_ENRICHMENT/20261224/22/763e2a59-5467-3160-9175-17472f2ce333/1_org_zoom.jpg",
+    "localImage": "brand_assets/products/1134106166.jpg",
+    "isNew": false,
+    "createdAt": 1776335140000
   },
   {
     "id": "1130183699",
@@ -530,20 +544,6 @@
     "localImage": "brand_assets/products/1167913092.jpg",
     "isNew": false,
     "createdAt": 1793976891000
-  },
-  {
-    "id": "1134106166",
-    "href": "https://www.trendyol.com/hepli-na/yu-ksek-bel-siyah-baggy-jean-kot-pantolon-deri-kemer-hediyeli-p-1134106166?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Yüksek Bel Siyah Baggy Jean Kot Pantolon - Deri Kemer Hediyeli",
-    "brand": "HEPLİNA",
-    "price": "1.700,00 TL",
-    "salePrice": 1700,
-    "listPrice": 1700,
-    "stock": 16,
-    "image": "https://cdn.dsmcdn.com/ty2102/prod/QC_ENRICHMENT/20261224/22/763e2a59-5467-3160-9175-17472f2ce333/1_org_zoom.jpg",
-    "localImage": "brand_assets/products/1134106166.jpg",
-    "isNew": false,
-    "createdAt": 1776335346000
   },
   {
     "id": "1132022869",
@@ -604,7 +604,7 @@
   {
     "id": "1130183741",
     "href": "https://www.trendyol.com/my-arja-jeans/arkadan-yirtmac-li-midi-boy-yu-ksek-bel-kot-etek-p-1130183741?merchantId=1199692&filterOverPriceListings=false",
-    "name": "Arkadan Yırtmaçl�� Midi Boy Yüksek Bel Kot Etek",
+    "name": "Arkadan Yırtmaçlı Midi Boy Yüksek Bel Kot Etek",
     "brand": "MY ARJA JEANS",
     "price": "1.600,00 TL",
     "salePrice": 1600,
@@ -805,10 +805,10 @@
     "price": "1.700,00 TL",
     "salePrice": 1700,
     "listPrice": 1700,
-    "stock": 2,
+    "stock": 1,
     "image": "https://cdn.dsmcdn.com/ty2128/prod/QC_ENRICHMENT/20261226/12/f3c94ae6-e45d-349e-9f51-f3f9bb0b53d2/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1066171806.jpg",
     "isNew": false,
-    "createdAt": 1765607107000
+    "createdAt": 1765607468000
   }
 ]
