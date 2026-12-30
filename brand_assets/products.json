@@ -259,7 +259,7 @@
     "price": "1.650,00 TL",
     "salePrice": 1650,
     "listPrice": 1650,
-    "stock": 19985,
+    "stock": 19986,
     "image": "https://cdn.dsmcdn.com/ty2054/prod/QC_ENRICHMENT/20261208/12/3ec06e33-1b44-3c57-ba0f-1a6a58e1d955/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1133087286.jpg",
     "isNew": false,
@@ -301,7 +301,7 @@
     "price": "1.650,00 TL",
     "salePrice": 1650,
     "listPrice": 1650,
-    "stock": 19966,
+    "stock": 19965,
     "image": "https://cdn.dsmcdn.com/ty2130/prod/QC_ENRICHMENT/20261226/10/d98cbd2a-67c9-326b-b207-100183b2acc9/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1135527363.jpg",
     "isNew": false,
@@ -781,7 +781,7 @@
     "image": "https://cdn.dsmcdn.com/ty1919/prod/QC_ENRICHMENT/20260710/12/06ec7b0a-4438-3c9b-8255-243ab3d2fe6a/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1074645990.jpg",
     "isNew": false,
-    "createdAt": 1791383083000
+    "createdAt": 1791383084000
   },
   {
     "id": "1142973745",
