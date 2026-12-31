@@ -273,7 +273,7 @@
     "price": "1.675,00 TL",
     "salePrice": 1675,
     "listPrice": 1675,
-    "stock": 19983,
+    "stock": 19984,
     "image": "https://cdn.dsmcdn.com/ty2102/prod/QC_ENRICHMENT/20261224/21/39ac357c-0495-32da-8aeb-e1f0e8693814/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139601707.jpg",
     "isNew": false,
@@ -445,7 +445,7 @@
     "image": "https://cdn.dsmcdn.com/ty2101/prod/QC_ENRICHMENT/20261224/22/66605fd0-4817-3824-96a6-f60fba6ccc3c/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1134106383.jpg",
     "isNew": false,
-    "createdAt": 1776335395000
+    "createdAt": 1776335125000
   },
   {
     "id": "1139601947",
@@ -455,7 +455,7 @@
     "price": "1.675,00 TL",
     "salePrice": 1675,
     "listPrice": 1675,
-    "stock": 74,
+    "stock": 75,
     "image": "https://cdn.dsmcdn.com/ty2101/prod/QC_ENRICHMENT/20261224/20/67008bad-7806-32d6-b5b9-7149ca6652a2/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1139601947.jpg",
     "isNew": false,
@@ -805,10 +805,10 @@
     "price": "1.650,00 TL",
     "salePrice": 1650,
     "listPrice": 1650,
-    "stock": 1,
+    "stock": 2,
     "image": "https://cdn.dsmcdn.com/ty2128/prod/QC_ENRICHMENT/20261226/12/f3c94ae6-e45d-349e-9f51-f3f9bb0b53d2/1_org_zoom.jpg",
     "localImage": "brand_assets/products/1066171806.jpg",
     "isNew": false,
-    "createdAt": 1765607468000
+    "createdAt": 1765607107000
   }
 ]
